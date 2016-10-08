@@ -1,6 +1,7 @@
 # Model
 
 **Note object**
+* id [auto-increment]
 * Title (required)
 * Description 
 * priority [1-5] (required, zahl)
