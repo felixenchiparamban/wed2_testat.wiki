@@ -12,14 +12,14 @@
 # Functions
 
 ## Anzeigen von Einträgen
-* buttons
+### buttons
 1. create new note
 2. sort buttons(by finish date, by created date, by importance)
 3. style switcher
 4. show/hide finished notes
 5. edit buttons for each note
 
-* list of notes
+### list of notes
 note view
 - first column ( due time, check box for isFinished)
 - second column ( note title and priority, description)
