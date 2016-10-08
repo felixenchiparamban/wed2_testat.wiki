@@ -36,6 +36,6 @@ see https://github.com/felixenchiparamban/wed2_testat/wiki/Software-Architecture
 
 # view
 
-- index.hdb template (show all notes)
-- noteEntry.hdb
-- updateNoteDetail.hdb
+- index.hbs template (show all notes)
+- noteEntry.hbs
+- updateNoteDetail.hbs
