@@ -1,25 +1,25 @@
 ## Main Requirements
 
-- **Create and edit notes**
--- Alle Felder vorhanden
-** Alle Input-Typen richtig gesetzt Validation vom Input (Title required)
-** Wichtigkeit zwischen 1-5
+### Create and edit notes
+* Alle Felder vorhanden
+* Alle Input-Typen richtig gesetzt Validation vom Input (Title required)
+* Wichtigkeit zwischen 1-5
 
-* Anzeigen von Einträgen
+### Anzeigen von Einträgen
 Wie in der Vorgabe (Video)
 
-* Sortieren von Notizen
+### Sortieren von Notizen
 Auf und Absteigend
 Bei Seiten-Refresh muss die Sortierung beibehalten werden.
 
-* Filtern von „abgeschlossenen" Notizen
+### Filtern von „abgeschlossenen" Notizen
 Bei Seiten-Refresh muss der Filter beibehalten werden.
 
-* Wechseln des Styles
+### Wechseln des Styles
 Der Style auf Master und Detail anwenden.
 Bei Seiten-Wechsel sollte die Auswahl beibehalten werden.
 
-* Fluides Design
+### Fluides Design
 Die Seite soll auf Smartphone (IPhone 5) und Desktop ordentlich aussehen
 
 
