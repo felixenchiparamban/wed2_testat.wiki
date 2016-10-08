@@ -1,7 +1,8 @@
 # routes
 - **"/"** --> Anzeigen von Einträgen
-- **"/create"** --> create a note (?style=black)
-- **"/edit"** --> edit a note (?id=[#] & style=black)
+- **"/create"** --> show create page (?style=black)
+- **"/edit"** --> show edit page (?id=[#] & style=black)
+- **"/save"** --> save the note (?id=[#] & style=black)
 
 # controller
 
@@ -11,8 +12,9 @@
 
 ##noteController
 - showNotes
-- createNote
-- editNote
+- showCreateNoteView
+- showEditNoteView
+- saveNote
 
 # service
 
