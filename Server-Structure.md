@@ -2,7 +2,9 @@
 - **"/"** --> Anzeigen von Einträgen
 - **"/create"** --> show create page (?style=black)
 - **"/edit"** --> show edit page (?id=[#] & style=black)
-- **"/save"** --> save the note (?id=[#] & style=black)
+- **"/save"** --> save the note (style=black)
+POST method
+requestBody: title=tileValue&desc=descValue
 
 # controller
 
