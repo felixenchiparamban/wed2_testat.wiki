@@ -1,7 +1,7 @@
 ## Main Requirements
 
-* **Create and edit notes**
-** Alle Felder vorhanden
+- **Create and edit notes**
+-- Alle Felder vorhanden
 ** Alle Input-Typen richtig gesetzt Validation vom Input (Title required)
 ** Wichtigkeit zwischen 1-5
 
