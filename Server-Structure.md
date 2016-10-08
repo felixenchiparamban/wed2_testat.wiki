@@ -3,8 +3,6 @@
 - **"/create"** --> create a note (?style=black)
 - **"/edit"** --> edit a note (?id=[#] & style=black)
 
-pass all requests to **noteController**
-
 # controller
 
 - check query parameters
@@ -30,6 +28,7 @@ pass all requests to **noteController**
 # model
 
 ## note "class/function"
+see https://github.com/felixenchiparamban/wed2_testat/wiki/Software-Architecture#model
 
 # view
 
