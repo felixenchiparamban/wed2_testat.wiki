@@ -25,7 +25,7 @@ note view
 - second column ( note title and priority, description)
 - third column (edit button)
 - if there are no notes, show a message 
-    Keine Todo gefunden
+"**Keine Todo gefunden**"
 
 ## Sortieren von Notizen
 - ?sortBy=[finishedDate/createdDate/priority]&sortOrder=[asc/desc]
