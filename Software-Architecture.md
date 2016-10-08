@@ -37,7 +37,8 @@ note view
 - ?style=[black/white]
 - default white
 
-##
+## Fluides Design
+- css @media-queries (width)
 
 
 
